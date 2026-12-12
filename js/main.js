@@ -8,3 +8,12 @@ const personalMovieDB = {
   genres: {},
   privat: false
 };
+
+
+for (let i = 0; i < 2; i++){
+  let movie = prompt('One of last watched film?', '');
+  let score = prompt('His score?', '');
+  personalMovieDB.movies[movie] = score;
+}
+
+console.log(personalMovieDB);
