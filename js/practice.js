@@ -153,3 +153,26 @@
 
 // isReady && count++; 
 // console.log(count); // 0
+
+
+// functions
+
+function sum(a,b){
+    return a+b;
+}
+
+console.log(sum(5,6));
+
+
+
+const click = function(text){
+    console.log(text);
+    return 1;
+};
+
+console.log(click('clock'));
+
+
+const foo = (a,b,c) => { return a*b*c }
+
+console.log(foo(4,6,7));
