@@ -176,3 +176,20 @@ console.log(click('clock'));
 const foo = (a,b,c) => { return a*b*c }
 
 console.log(foo(4,6,7));
+
+
+
+let str = 'bla bla car';
+
+console.log(str.indexOf('car'));
+
+console.log(str.slice(5,8));
+console.log(str.substring(5,8));
+
+console.log(str.substr(5,5));
+
+
+let num = '12.2424p[xxfsffdsf';
+let numTest = '12123123f1231321'
+console.log(parseInt(numTest))
+
