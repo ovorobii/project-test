@@ -52,6 +52,14 @@ function detectMyLevel() {
   console.log(personalMovieDB.count);
 }
 
+
+
+function showMyDB() {
+  if (!personalMovieDB.privat){
+    console.log(personalMovieDB)
+  }
+}
+
 start();
 const personalMovieDB = {
   count: numberOfFilms,
@@ -62,3 +70,4 @@ const personalMovieDB = {
 };
 rememberMyFilms();
 detectMyLevel();
+showMyDB();
