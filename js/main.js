@@ -60,6 +60,16 @@ function showMyDB() {
   }
 }
 
+function writeYourGenres(){
+  for(let i = 0; i < 3; i++){
+    let answer = prompt(`Your favourite genre by number ${i+1}`)
+    while(answer === null || answer.trim() === '' || !isNaN(answer)){
+      answer = prompt(`Your favourite genre by number ${i+1}`)
+    }
+    personalMovieDB.chgenres[i] = answer;
+  }
+}
+
 start();
 const personalMovieDB = {
   count: numberOfFilms,
@@ -68,6 +78,9 @@ const personalMovieDB = {
   genres: {},
   privat: false
 };
+
+
 rememberMyFilms();
 detectMyLevel();
+writeYourGenres();
 showMyDB();
