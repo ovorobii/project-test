@@ -157,39 +157,39 @@
 
 // functions
 
-function sum(a,b){
-    return a+b;
-}
+// function sum(a,b){
+//     return a+b;
+// }
 
-console.log(sum(5,6));
-
-
-
-const click = function(text){
-    console.log(text);
-    return 1;
-};
-
-console.log(click('clock'));
-
-
-const foo = (a,b,c) => { return a*b*c }
-
-console.log(foo(4,6,7));
+// console.log(sum(5,6));
 
 
 
-let str = 'bla bla car';
+// const click = function(text){
+//     console.log(text);
+//     return 1;
+// };
 
-console.log(str.indexOf('car'));
-
-console.log(str.slice(5,8));
-console.log(str.substring(5,8));
-
-console.log(str.substr(5,5));
+// console.log(click('clock'));
 
 
-let num = '12.2424p[xxfsffdsf';
-let numTest = '12123123f1231321'
-console.log(parseInt(numTest))
+// const foo = (a,b,c) => { return a*b*c }
+
+// console.log(foo(4,6,7));
+
+
+
+// let str = 'bla bla car';
+
+// console.log(str.indexOf('car'));
+
+// console.log(str.slice(5,8));
+// console.log(str.substring(5,8));
+
+// console.log(str.substr(5,5));
+
+
+// let num = '12.2424p[xxfsffdsf'; 
+// let numTest = '12123123f1231321'
+// console.log(parseInt(numTest))
 
