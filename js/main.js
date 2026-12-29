@@ -1,6 +1,12 @@
 
 let numberOfFilms;
-
+const personalMovieDB = {
+    count: numberOfFilms,
+    movies: {},
+    actors: {},
+    genres: [],
+    privat: false
+};
 
 
 function start() {
@@ -10,8 +16,10 @@ function start() {
     numberOfFilms = prompt("How many films did you watched?", '');
   }
 
-  numberOfFilms = +numberOfFilms;
+  personalMovieDB.count = +numberOfFilms;
   console.log(numberOfFilms);
+
+ 
 }
 
 
@@ -66,20 +74,11 @@ function writeYourGenres(){
     while(answer === null || answer.trim() === '' || !isNaN(answer)){
       answer = prompt(`Your favourite genre by number ${i+1}`)
     }
-    personalMovieDB.chgenres[i] = answer;
+    personalMovieDB.genres.push(answer)
   }
 }
 
 start();
-const personalMovieDB = {
-  count: numberOfFilms,
-  movies: {},
-  actors: {},
-  genres: {},
-  privat: false
-};
-
-
 rememberMyFilms();
 detectMyLevel();
 writeYourGenres();
